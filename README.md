@@ -35,6 +35,19 @@ Full-stack recipe application with intelligent filtering — React, Node.js and 
    npm install
    ```
 
+## Configuration
+
+Create `backend/.env` from the provided example (this file is **not** versioned, never commit it):
+
+```bash
+cp backend/.env.example backend/.env
+```
+
+| Variable    | Description                                                                                   |
+|-------------|-----------------------------------------------------------------------------------------------|
+| `PORT`      | Port of the API (default `5000`)                                                              |
+| `MONGO_URI` | MongoDB connection string (local `mongodb://localhost:27017/cookalgo` or a MongoDB Atlas URI) |
+
 ## Running the project
 
 1. Start the backend (in the `backend` folder):

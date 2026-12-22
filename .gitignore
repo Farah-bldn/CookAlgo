@@ -1,0 +1,10 @@
+# Dépendances
+node_modules/
+
+# Secrets et variables d'environnement
+.env
+backend/.env
+client/.env
+
+# Divers
+.DS_Store
