@@ -1,23 +1,50 @@
-# Projet CookAlgo - README
+# CookAlgo
 
-**Étudiants :** Farah BELAIDOUNI & Mehdi RABEHI
+Full-stack recipe application with intelligent filtering — React, Node.js and MongoDB.
 
-## Prérequis
-* Node.js et MongoDB doivent être installés.
+**Authors:** Farah Belaidouni & Mehdi Rabehi
+
+## Features
+
+- Advanced recipe search and intelligent filtering
+- Public and private user profiles
+- Likes and dynamic comments
+- Admin interface
+
+## Tech stack
+
+- **Frontend:** React (JavaScript)
+- **Backend:** Node.js
+- **Database:** MongoDB
+
+## Prerequisites
+
+- Node.js and MongoDB must be installed.
 
 ## Installation
-1. Dans le dossier backend :
-   npm install
 
-2. Dans le dossier client :
-   npm install
+1. In the `backend` folder:
 
-## Démarrage du projet
-1. Lancer le backend (dossier backend) :
+   ```bash
+   npm install
+   ```
+
+2. In the `client` folder:
+
+   ```bash
+   npm install
+   ```
+
+## Running the project
+
+1. Start the backend (in the `backend` folder):
+
+   ```bash
    node server.js
+   ```
 
-2. Lancer le frontend (dossier client) :
+2. Start the frontend (in the `client` folder):
+
+   ```bash
    npm start
-
-## Fonctionnalités
-* Recherche avancée, gestion des profils publics/privés, likes et commentaires dynamiques, interface Admin.
+   ```
