@@ -201,7 +201,7 @@ const MainPage = () => {
                             </div>
                             <div>
                                 <label style={{ display: 'block', fontSize: '0.9em', fontWeight: 'bold' }}>Auteur :</label>
-                                <input type="text" placeholder="Ex: Mehdi..." value={author} onChange={e => setAuthor(e.target.value)} style={{ width: '95%', padding: '8px', background: theme.inputBg, color: theme.inputText, borderRadius: '4px', border: `1px solid ${theme.border}` }} />
+                                <input type="text" placeholder="Ex: Farah..." value={author} onChange={e => setAuthor(e.target.value)} style={{ width: '95%', padding: '8px', background: theme.inputBg, color: theme.inputText, borderRadius: '4px', border: `1px solid ${theme.border}` }} />
                             </div>
                             <div style={{ display: 'flex', gap: '10px' }}>
                                 <div style={{ flex: 1 }}>

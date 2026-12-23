@@ -2,7 +2,7 @@
 
 Full-stack recipe application with intelligent filtering — React, Node.js and MongoDB.
 
-**Authors:** Farah Belaidouni & Mehdi Rabehi
+**Author:** Farah Belaidouni
 
 ## Features
 
